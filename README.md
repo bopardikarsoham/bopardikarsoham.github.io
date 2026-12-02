@@ -1,4 +1,4 @@
-# sohamb172.github.io
+# bopardikarsoham.github.io
 
 Personal academic site (Jekyll, built automatically by GitHub Pages).
 

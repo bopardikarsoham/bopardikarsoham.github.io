@@ -1,6 +1,6 @@
 title: Soham Bopardikar
 description: Graduate student in Electrical and Computer Engineering, Northeastern University. Quantum computing.
-url: "https://sohamb172.github.io"
+url: "https://bopardikarsoham.github.io"
 baseurl: ""
 
 # Profile links — edit here, used across the site
@@ -12,7 +12,7 @@ author:
   photo: ""                     # e.g. /assets/img/profile.jpg  (leave empty to hide)
   cv: /assets/files/cv.pdf      # put your CV PDF at this path
   scholar: ""                   # full Google Scholar URL, e.g. https://scholar.google.com/citations?user=XXXX
-  github: https://github.com/sohamb172
+  github: https://github.com/bopardikarsoham
   linkedin: https://www.linkedin.com/in/sohamb172
 
 nav:
