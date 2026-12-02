@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{% assign a = site.author %}
+<div class="profile">
+  {% if a.photo != "" %}<img src="{{ a.photo | relative_url }}" alt="{{ a.name }}">{% endif %}
+  <div>
+    <h1 style="margin-top:0">{{ a.name }}</h1>
+    <p class="meta">{{ a.position }}<br>{{ a.affiliation }}</p>
+    {% include links.html %}
+  </div>
+</div>
+
+<p>I am a master's student in Electrical and Computer Engineering at Northeastern University. My work is on quantum algorithms and their behaviour on real hardware and at scale: quantum optimization for protein structure prediction, quantum kernel methods for molecular property prediction, and, more recently, quantum error correction and fault-tolerant resource estimation.</p>
+
+<p>Previously I was an intern at St. Jude Children's Research Hospital and at IBM Research India, and a mentee in the Qiskit Advocate Mentorship Program. I received my B.Tech. from the College of Engineering Pune.</p>
+
+<h2>Research interests</h2>
+<ul>
+  <li>Quantum algorithms</li>
+  <li>Quantum machine learning</li>
+  <li>Quantum error correction</li>
+  <li>Fault-tolerant quantum computing</li>
+  <li>Quantum architecture</li>
+  <li>Quantum–classical co-design</li>
+</ul>
+
+<h2>Recent news</h2>
+<ul class="news">
+{% for n in site.data.news limit:4 %}
+  <li><span class="date">{{ n.date }}</span> {{ n.text }}</li>
+{% endfor %}
+</ul>
+<p><a href="{{ '/news/' | relative_url }}">All news →</a></p>

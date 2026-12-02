@@ -1,0 +1,8 @@
+{% assign a = site.author %}
+<p class="links">
+  {% if a.cv %}<a href="{{ a.cv | relative_url }}">CV</a>{% endif %}
+  {% if a.scholar != "" %}<a href="{{ a.scholar }}">Google Scholar</a>{% endif %}
+  {% if a.github %}<a href="{{ a.github }}">GitHub</a>{% endif %}
+  {% if a.linkedin %}<a href="{{ a.linkedin }}">LinkedIn</a>{% endif %}
+  {% if a.email %}<a href="mailto:{{ a.email }}">Email</a>{% endif %}
+</p>

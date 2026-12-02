@@ -1,0 +1,28 @@
+---
+layout: default
+title: CV and Contact
+permalink: /cv/
+---
+<p><a href="{{ site.author.cv | relative_url }}">Download CV (PDF)</a></p>
+
+<h2>Education</h2>
+{% for e in site.data.education %}
+<div class="entry">
+  <h3>{{ e.school }}</h3>
+  <p class="meta">{{ e.degree }} · {{ e.place }} · {{ e.dates }}</p>
+  {% if e.notes %}<p>{{ e.notes }}</p>{% endif %}
+</div>
+{% endfor %}
+
+<h2>Honors</h2>
+<ul>
+  <li>Winner, BlueQubit in-person challenge, Yale Quantum Hackathon 2025</li>
+  <li>Participant, Alice &amp; Bob in-person challenge, MIT iQuHACK 2025</li>
+  <li>Qiskit Global Summer School 2025</li>
+  <li>Qiskit Advocate; IBM Certified Quantum Developer (Qiskit v0.2X)</li>
+</ul>
+
+<h2>Contact</h2>
+<p>{{ site.author.name }}<br>Department of Electrical and Computer Engineering<br>Northeastern University, Boston, MA<br>
+<a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+{% include links.html %}

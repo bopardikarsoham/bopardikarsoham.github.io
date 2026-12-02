@@ -1,0 +1,35 @@
+# Each project: title, status, summary, and optional motivation / method / findings / figure / links.
+# Only state findings that are already established; leave a field out if unsure.
+- title: Quantum kernels on classical data — when and why they help
+  status: Ongoing (manuscripts in preparation)
+  motivation: Reported quantum-kernel advantages are often measured against weak classical baselines. The goal is to identify which properties of a kernel and a target determine whether a quantum kernel can outperform a well-tuned classical one.
+  method: Projected quantum kernels evaluated against a cross-validated classical kernel family on benchmark classification and regression tasks and on a 128-qubit binding-affinity task (PDBbind), together with diagnostics such as the geometric difference and controlled kernel-versus-target experiments.
+  findings: On the naturally defined tasks tested so far, the quantum kernel performs at parity with or behind tuned classical kernels; the work focuses on characterizing the conditions under which a quantum kernel is expected to win.
+
+- title: Protein structure prediction on gate-based quantum computers
+  status: Published (JCTC 2024); follow-up preprint (arXiv 2025)
+  motivation: Lattice protein folding maps naturally to an optimization problem, which makes it a useful testbed for near-term quantum optimization on real hardware.
+  method: Protein chains encoded as Ising Hamiltonians; VQE-CVaR and QAOA run on 127- and 133-qubit IBM processors with EPLG-informed circuit depth and ZNE / M3 error mitigation.
+  links:
+    - { name: Paper, url: "https://doi.org/10.1021/acs.jctc.4c00848" }
+    - { name: Preprint, url: "https://arxiv.org/abs/2510.15316" }
+
+- title: Molecular docking with Pauli Correlation Encoding
+  status: Ongoing
+  motivation: Pauli Correlation Encoding (PCE) encodes many binary variables in few qubits, which may make docking-related combinatorial problems tractable on near-term devices.
+  method: Formulating docking pose-selection problems for PCE and benchmarking against strong classical solvers.
+
+- title: Fault-tolerant resource estimation
+  status: Ongoing
+  motivation: Estimating the logical and physical resources needed to run quantum algorithms at useful scale.
+  method: Resource estimation of algorithm scaling with Q# / Azure Quantum Resource Estimator and Qualtran.
+
+- title: FPGA-based quantum error-correction decoding
+  status: Course project, EECE 5698 (2026)
+  motivation: Surface-code decoding must keep pace with the syndrome rate of the quantum hardware, which motivates hardware decoders.
+  method: Union-Find decoder implemented in C++ as a golden reference and ported to a Xilinx Alveo U280 FPGA with Vitis HLS.
+  findings: The C++ reference decoder was validated against a testbench on 9.5 million simulated decoding runs across code sizes.
+
+- title: Benchmarking classical GPU kernels vs. quantum kernels
+  status: Course project
+  method: CUDA Quantum and Qiskit simulations on an NVIDIA T4 compared with classical counterparts (Hamiltonian evolution, QFT vs FFT, QAOA Max-Cut up to 18 qubits) on runtime, accuracy, power, and memory.

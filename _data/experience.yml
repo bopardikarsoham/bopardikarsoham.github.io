@@ -1,0 +1,40 @@
+# Newest first. Edit freely.
+- org: St. Jude Children's Research Hospital
+  role: AI & Quantum Computing Intern
+  place: Memphis, TN
+  dates: Jul 2025 – Dec 2025
+  advisor: Dr. Christoph Gorgulla
+  points:
+    - Designed and benchmarked a hybrid quantum–classical Graph Quantum Attention Network (GQAT) scoring function for binding-affinity prediction in drug-discovery pipelines.
+    - Featurized molecular datasets with RDKit and PyTorch Geometric; trained molecular GNNs on NVIDIA H100 GPUs (17K+ molecular graphs) with Optuna hyperparameter optimization on the St. Jude HPC cluster.
+    - Developed custom quantum feature maps, ran experiments on the 156-qubit IBM Marrakesh system, and performed resource estimation with Qualtran.
+
+- org: Northeastern University
+  role: Graduate Research Assistant
+  place: Boston, MA
+  dates: Sep 2024 – May 2025
+  advisor: Prof. Sijia Dong
+  points:
+    - Quantum computing applications in computational chemistry.
+    - Compared quantum computing / quantum annealing approaches with Quantum Monte Carlo methods for chemistry problems.
+
+- org: IBM Research India
+  role: Research Intern
+  place: Remote
+  dates: Feb 2023 – Sep 2023
+  advisor: Dr. Kalyan Dasgupta (IBM Research) and Dr. Sanjib Senapati's group (IIT Madras)
+  points:
+    - Formulated a quantum-optimization-based protein structure prediction algorithm, encoding protein chains as Hamiltonians.
+    - Ran VQE-CVaR and QAOA on the 127-qubit IBM Cusco and 133-qubit IBM Heron processors; tuned ansatz depth using error-per-layered-gate (EPLG) metrics; used ZNE and M3 for error mitigation.
+    - Developed a pyqubo–Qiskit plugin converting quadratic programs to Ising Hamiltonian dictionaries.
+    - Work published in the Journal of Chemical Theory and Computation (2024).
+
+- org: Qiskit Advocate Mentorship Program, IBM
+  role: Research Intern
+  place: Remote
+  dates: Sep 2022 – Dec 2022
+  advisor: Dr. Daniel Sierra-Sosa and Dr. Pierre Decoodt
+  points:
+    - Applied quantum machine learning to cardiomegaly / ischemic heart disease imaging and tabular data.
+    - Used tensor networks (MPS, MERA, TTN), QSVMs, variational quantum classifiers, and hybrid classical–quantum transfer learning.
+    - The hybrid model gave reliable saliency maps in 94% (Qiskit) and 92% (PennyLane) of cases, versus 61% for the classical counterpart.

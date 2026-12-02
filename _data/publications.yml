@@ -1,0 +1,36 @@
+# type: published | preprint | in-preparation
+# Wrap your name in ** ** to bold it.
+- type: published
+  authors: "Pamidimukkala, J. V., **Bopardikar, S.**, Dakshinamoorthy, A., Kannan, A., Dasgupta, K., & Senapati, S."
+  title: "Protein Structure Prediction with High Degrees of Freedom in a Gate-Based Quantum Computer"
+  venue: "Journal of Chemical Theory and Computation"
+  year: 2024
+  doi: 10.1021/acs.jctc.4c00848
+
+- type: published
+  authors: "Decoodt, P., Liang, T. J., **Bopardikar, S.**, Santhanam, H., Eyembe, A., Garcia-Zapirain, B., & Sierra-Sosa, D."
+  title: "Hybrid Classical–Quantum Transfer Learning for Cardiomegaly Detection in Chest X-rays"
+  venue: "Journal of Imaging 9(7), 128"
+  year: 2023
+  doi: 10.3390/jimaging9070128
+
+- type: preprint
+  authors: "Kannan, A., Pamidimukkala, J. V., Dakshinamoorthy, A., **Bopardikar, S.**, Dasgupta, K., & Senapati, S."
+  title: "Capturing Protein Free Energy Landscape using Efficient Quantum Encoding"
+  venue: "arXiv:2510.15316"
+  year: 2025
+  link: https://arxiv.org/abs/2510.15316
+
+- type: preprint
+  authors: "**Bopardikar, S.**, Montoya, M., Decoodt, P., Lalinde-Pulido, J. G., & Sierra-Sosa, D."
+  title: "Quantum Machine Learning and Tensor Networks as an Aid in the Clinical Diagnosis of Coronary Artery Disease"
+  venue: "Research Square preprint"
+  year: 2024
+  doi: 10.21203/rs.3.rs-3922115/v1
+
+# Add ongoing manuscripts here with type: in-preparation, e.g.
+# - type: in-preparation
+#   authors: "**Bopardikar, S.**, ..."
+#   title: "..."
+#   venue: "Manuscript in preparation"
+#   year: 2026

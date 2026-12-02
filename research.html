@@ -1,0 +1,12 @@
+---
+layout: default
+title: Research Experience
+permalink: /research/
+---
+{% for e in site.data.experience %}
+<div class="entry">
+  <h3>{{ e.org }}</h3>
+  <p class="meta">{{ e.role }} · {{ e.place }} · {{ e.dates }}{% if e.advisor %}<br>Advisor(s): {{ e.advisor }}{% endif %}</p>
+  <ul>{% for p in e.points %}<li>{{ p }}</li>{% endfor %}</ul>
+</div>
+{% endfor %}

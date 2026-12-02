@@ -1,0 +1,16 @@
+---
+layout: default
+title: Research Projects
+permalink: /projects/
+---
+{% for p in site.data.projects %}
+<div class="entry">
+  <h3>{{ p.title }}</h3>
+  {% if p.status %}<p class="meta">{{ p.status }}</p>{% endif %}
+  {% if p.motivation %}<p><strong>Motivation.</strong> {{ p.motivation }}</p>{% endif %}
+  {% if p.method %}<p><strong>Approach.</strong> {{ p.method }}</p>{% endif %}
+  {% if p.findings %}<p><strong>Findings.</strong> {{ p.findings }}</p>{% endif %}
+  {% if p.figure %}<figure><img src="{{ p.figure | relative_url }}" alt=""><figcaption>{{ p.caption }}</figcaption></figure>{% endif %}
+  {% if p.links %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+</div>
+{% endfor %}
